@@ -1,0 +1,5 @@
+course_name,avg_rating,total_reviews,positive_pct,negative_pct
+Data Science 101,3.28,39,48.72,35.9
+Database Systems,3.14,36,44.44,36.11
+Machine Learning,3.18,38,44.74,36.84
+Web Development,3.22,37,43.24,35.14
